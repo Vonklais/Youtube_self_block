@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Tab Controller",
+  "version": "1.0.0",
+  "description": "Allow all of YouTube, block only Shorts, or close every YouTube tab.",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "YouTube Access Mode",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Access Mode</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <span class="logo" aria-hidden="true">▶</span>
+        <div>
+          <h1>YouTube Access Mode</h1>
+          <p>Choose which YouTube tabs are allowed</p>
+        </div>
+      </header>
+
+      <form id="mode-form">
+        <label class="option option--allow">
+          <input type="radio" name="mode" value="allow_all">
+          <span class="option__marker" aria-hidden="true"></span>
+          <span class="option__content">
+            <strong>Allow all of YouTube</strong>
+            <small>Videos, Shorts, and YouTube Music remain available</small>
+          </span>
+        </label>
+
+        <label class="option option--shorts">
+          <input type="radio" name="mode" value="block_shorts">
+          <span class="option__marker" aria-hidden="true"></span>
+          <span class="option__content">
+            <strong>Block YouTube Shorts only</strong>
+            <small>Close tabs whose address contains /shorts/…</small>
+          </span>
+        </label>
+
+        <label class="option option--block">
+          <input type="radio" name="mode" value="block_all">
+          <span class="option__marker" aria-hidden="true"></span>
+          <span class="option__content">
+            <strong>Block all of YouTube</strong>
+            <small>Close every YouTube tab</small>
+          </span>
+        </label>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
